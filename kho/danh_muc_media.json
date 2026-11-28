@@ -1919,6 +1919,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 1754947382186897051, dataset/images/1851972142048297272.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0474",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ban dát sẩn đỏ lan tỏa ở đùi, da đỏ loang lổ xen vùng lành, nền có sẩn li ti (minh họa ban dạng sởi ngày 2 phát ban; nhãn SCIN gốc Drug Rash)",
+   "tep": "hinh/HA-DA-0474.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2522251872979086140, dataset/images/-3072904094876526138.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0475",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ban dát sẩn đỏ lan tỏa ở đùi, chụp rộng hơn (minh họa ban dạng sởi ngày 2 phát ban; nhãn SCIN gốc Drug Rash)",
+   "tep": "hinh/HA-DA-0475.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2522251872979086140, dataset/images/-8416200374477262413.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
