@@ -1941,6 +1941,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2522251872979086140, dataset/images/-8416200374477262413.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0476",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc: mảng đỏ hình tròn, ranh giới khá rõ, phủ sẩn nhỏ li ti ở vùng hông – thắt lưng (nhãn SCIN gốc Allergic Contact Dermatitis, ảnh chụp gần)",
+   "tep": "hinh/HA-DA-0476.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 4567625753150358419, dataset/images/4567625753150358419.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
