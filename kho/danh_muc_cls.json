@@ -3033,6 +3033,22 @@
     "soi ky sinh trung mau",
     "plasmodium"
    ]
+  },
+  {
+   "id": "dien_co",
+   "ten": "Điện cơ – đo dẫn truyền thần kinh",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 600000,
+   "phut": 45,
+   "mac_dinh": "Dẫn truyền cảm giác và vận động các dây thần kinh khảo sát trong giới hạn bình thường; điện cơ kim không thấy dấu mất phân bố thần kinh",
+   "tu_khoa": [
+    "dien co",
+    "emg",
+    "dan truyen than kinh",
+    "ncv",
+    "do dan truyen"
+   ]
   }
  ]
 }
