@@ -3049,6 +3049,23 @@
     "ncv",
     "do dan truyen"
    ]
+  },
+  {
+   "id": "xq_co_nghieng",
+   "ten": "X-quang cổ nghiêng (mô mềm trước cột sống, khoang sau họng)",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 100000,
+   "phut": 30,
+   "mac_dinh": "Mô mềm trước cột sống cổ không dày, đường khí quản thông thoáng",
+   "tu_khoa": [
+    "x quang co nghieng",
+    "xquang co nghieng",
+    "phim co nghieng",
+    "chup co nghieng",
+    "x quang mo mem co",
+    "khoang sau hong"
+   ]
   }
  ]
 }
