@@ -2040,6 +2040,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -7706133768652999375, dataset/images/5959129552905070493.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0496",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn ngứa do côn trùng đốt: sẩn tròn hồng đỏ khoảng 1 cm có chấm đỏ ở giữa trên cánh tay",
+   "tep": "hinh/HA-DA-0496.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1678750316975404495, dataset/images/-4220305633121477392.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
