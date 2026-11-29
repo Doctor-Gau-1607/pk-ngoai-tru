@@ -2018,6 +2018,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -5243473738898827493, dataset/images/7925334954540637815.png (nhãn SCIN: Allergic Contact Dermatitis)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0489",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Lòng bàn chân (tay chân miệng không điển hình): vài sẩn hồng ban đỏ 2–3 mm rải rác ở gốc ngón cái, ổ gan chân và kẽ ngón, chưa thành bóng nước rõ",
+   "tep": "hinh/HA-DA-0489.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7627550629690915266, dataset/images/-6756969327932125455.png (nhãn SCIN: Hand foot and mouth disease, trọng số 0,55)",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
