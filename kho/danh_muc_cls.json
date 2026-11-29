@@ -782,7 +782,9 @@
     "phan soi tuoi",
     "ky sinh trung phan",
     "hong cau trong phan",
-    "bach cau trong phan"
+    "bach cau trong phan",
+    "trung san la gan nho",
+    "trung san"
    ]
   },
   {
@@ -3065,6 +3067,23 @@
     "chup co nghieng",
     "x quang mo mem co",
     "khoang sau hong"
+   ]
+  },
+  {
+   "id": "elisa_slgn",
+   "ten": "ELISA kháng thể kháng sán lá gan nhỏ (Clonorchis/Opisthorchis)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 300000,
+   "phut": 1440,
+   "mac_dinh": "ELISA kháng thể kháng sán lá gan nhỏ: âm tính.",
+   "tu_khoa": [
+    "elisa san la gan nho",
+    "elisa slgn",
+    "khang the san la gan nho",
+    "mien dich san la gan nho",
+    "clonorchis",
+    "opisthorchis"
    ]
   }
  ]
