@@ -2007,6 +2007,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2428548180168795187, dataset/images/8144945695157917085.png (nhãn SCIN: Insect Bite)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0487",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc cấp ở cẳng chân: nhiều mảng đỏ hồng đến đỏ sẫm không đều, rải sẩn nhỏ, vài điểm trợt nông bóng ẩm, xếp loang lổ trên mặt trước cẳng chân",
+   "tep": "hinh/HA-DA-0487.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -5243473738898827493, dataset/images/7925334954540637815.png (nhãn SCIN: Allergic Contact Dermatitis)",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
