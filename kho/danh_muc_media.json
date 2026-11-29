@@ -2029,6 +2029,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -7627550629690915266, dataset/images/-6756969327932125455.png (nhãn SCIN: Hand foot and mouth disease, trọng số 0,55)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0492",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da cơ địa ở nếp gấp (nếp khuỷu/khoeo), giai đoạn bán cấp: da đỏ sẫm, bóng ướt do rỉ dịch trong, vết xước, sạm màu; chưa bội nhiễm",
+   "tep": "hinh/HA-DA-0492.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7706133768652999375, dataset/images/5959129552905070493.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
