@@ -3123,6 +3123,23 @@
     "uue",
     "bai tiet acid uric"
    ]
+  },
+  {
+   "id": "ogtt",
+   "ten": "Nghiệm pháp dung nạp glucose đường uống 75 g (glucose lúc đói và sau 2 giờ)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 100000,
+   "phut": 150,
+   "mac_dinh": "Glucose đói 5,3 mmol/L; sau 2 giờ 6,8 mmol/L",
+   "tu_khoa": [
+    "ogtt",
+    "npdng",
+    "dung nap glucose",
+    "nghiem phap dung nap",
+    "uong duong 75g",
+    "glucose sau 2 gio"
+   ]
   }
  ]
 }
