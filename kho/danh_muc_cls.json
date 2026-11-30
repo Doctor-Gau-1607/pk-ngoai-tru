@@ -3106,6 +3106,23 @@
     "sjogren",
     "ro la"
    ]
+  },
+  {
+   "id": "acid_uric_nieu_24h",
+   "ten": "Acid uric niệu 24 giờ (thu nước tiểu 24 giờ)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 100000,
+   "phut": 1440,
+   "mac_dinh": "Acid uric niệu 24 giờ 500 mg (dưới 600 mg/24 giờ: giảm thải tương đối)",
+   "tu_khoa": [
+    "acid uric nieu",
+    "acid uric nieu 24 gio",
+    "uric nieu 24h",
+    "nuoc tieu 24 gio",
+    "uue",
+    "bai tiet acid uric"
+   ]
   }
  ]
 }
