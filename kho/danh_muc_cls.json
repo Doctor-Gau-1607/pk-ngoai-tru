@@ -3085,6 +3085,27 @@
     "clonorchis",
     "opisthorchis"
    ]
+  },
+  {
+   "id": "anti_ssa_ssb",
+   "ten": "Kháng thể anti-SSA/Ro và anti-SSB/La (nghi hội chứng Sjögren)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 300000,
+   "phut": 1440,
+   "mac_dinh": "Anti-SSA/Ro âm tính. Anti-SSB/La âm tính.",
+   "tu_khoa": [
+    "anti ssa",
+    "anti ssb",
+    "ssa",
+    "ssb",
+    "anti ro",
+    "anti la",
+    "khang the ro",
+    "khang the la",
+    "sjogren",
+    "ro la"
+   ]
   }
  ]
 }
