@@ -2051,6 +2051,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 1678750316975404495, dataset/images/-4220305633121477392.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0502",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da cơ địa (chàm) ở hố khuỷu của trẻ: đám hồng nhạt, ranh giới mờ, da hơi khô và dày nhẹ, bong vảy mịn; không mụn nước, không vảy tiết, không mủ.",
+   "tep": "hinh/HA-DA-0502.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 335846587626430311, dataset/images/-9071217807268156605.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
