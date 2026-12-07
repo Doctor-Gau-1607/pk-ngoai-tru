@@ -3189,6 +3189,24 @@
     "du tru buong trung",
     "xet nghiem amh"
    ]
+  },
+  {
+   "id": "sa_mo_mem",
+   "ten": "Siêu âm mô mềm dưới da (tìm ổ mủ, đánh giá độ sâu)",
+   "nhom": "sieu_am",
+   "co_ban": false,
+   "gia": 200000,
+   "phut": 20,
+   "mac_dinh": "Lớp mỡ dưới da bình thường, không thấy ổ dịch, không thấy khí dưới da.",
+   "tu_khoa": [
+    "sieu am mo mem",
+    "sieu am da",
+    "sieu am ap xe",
+    "sieu am duoi da",
+    "sieu am nhot",
+    "sieu am vung sung",
+    "sieu am cuc"
+   ]
   }
  ]
 }
