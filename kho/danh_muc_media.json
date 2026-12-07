@@ -2084,6 +2084,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -76040793421888546, dataset/images/8040196583187577068.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0527",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ban xuất huyết dưới da (chấm xuất huyết và mảng tím nhỏ) ở mặt trước–ngoài đùi, do INR tăng cao ở người dùng warfarin (nhãn SCIN: Purpura, da Fitzpatrick 3)",
+   "tep": "hinh/HA-DA-0527.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -218355838670686470, dataset/images/-3357171189808554412.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
