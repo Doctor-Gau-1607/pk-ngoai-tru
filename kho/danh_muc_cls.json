@@ -3155,6 +3155,40 @@
     "ca-125",
     "dau an ung thu buong trung"
    ]
+  },
+  {
+   "id": "hsg",
+   "ten": "Chụp tử cung – vòi trứng có cản quang (HSG) hoặc siêu âm cản âm vòi trứng (HyCoSy)",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 600000,
+   "phut": 60,
+   "mac_dinh": "Buồng tử cung hình tam giác, thuốc cản quang qua cả hai vòi và tràn vào ổ bụng hai bên.",
+   "tu_khoa": [
+    "hsg",
+    "chup tu cung voi trung",
+    "chup tu cung",
+    "chup voi trung",
+    "hycosy",
+    "thong voi trung",
+    "sieu am can am voi trung",
+    "tu cung voi trung"
+   ]
+  },
+  {
+   "id": "amh",
+   "ten": "AMH (anti-Müllerian hormone) huyết thanh",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 700000,
+   "phut": 240,
+   "mac_dinh": "AMH trong giới hạn bình thường theo tuổi.",
+   "tu_khoa": [
+    "amh",
+    "anti mullerian",
+    "du tru buong trung",
+    "xet nghiem amh"
+   ]
   }
  ]
 }
