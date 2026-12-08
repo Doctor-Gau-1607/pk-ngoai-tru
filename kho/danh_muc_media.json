@@ -2106,6 +2106,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -5178534436716211188, dataset/images/-7724970111996079583.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0543",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Lòng bàn tay hai bên của trẻ em (tay chân miệng không điển hình): nhiều đám hồng ban phẳng đỏ hồng vài mm đến khoảng 1 cm ở mô cái, gan tay và nền các ngón, chưa thấy bóng nước rõ",
+   "tep": "hinh/HA-DA-0543.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 6287597694596559141, dataset/images/-3734925325452792716.png (nhãn SCIN: Viral Exanthem 0,41, Hand foot and mouth disease 0,41, Eczema 0,18)",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
