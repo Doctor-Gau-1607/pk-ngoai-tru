@@ -3207,6 +3207,53 @@
     "sieu am vung sung",
     "sieu am cuc"
    ]
+  },
+  {
+   "id": "dst_1mg",
+   "ten": "Nghiệm pháp ức chế dexamethason 1 mg qua đêm (cortisol huyết thanh 8 giờ sáng hôm sau)",
+   "nhom": "xn",
+   "gia": 250000,
+   "phut": 720,
+   "mac_dinh": "Cortisol sau 1 mg dexamethason dưới 50 nmol/L (1,8 µg/dL)",
+   "tu_khoa": [
+    "dexamethason",
+    "dst",
+    "nghiem phap uc che",
+    "uc che dexamethason",
+    "dex 1 mg"
+   ],
+   "co_ban": false
+  },
+  {
+   "id": "ufc",
+   "ten": "Cortisol tự do niệu 24 giờ",
+   "nhom": "xn",
+   "gia": 300000,
+   "phut": 1440,
+   "mac_dinh": "Cortisol tự do niệu 24 giờ trong giới hạn bình thường",
+   "tu_khoa": [
+    "cortisol nieu",
+    "cortisol tu do nieu",
+    "ufc",
+    "cortisol nieu 24 gio",
+    "nuoc tieu 24 gio cortisol"
+   ],
+   "co_ban": false
+  },
+  {
+   "id": "cortisol_dem_nuoc_bot",
+   "ten": "Cortisol nước bọt nửa đêm",
+   "nhom": "xn",
+   "gia": 350000,
+   "phut": 1440,
+   "mac_dinh": "Cortisol nước bọt nửa đêm trong giới hạn bình thường",
+   "tu_khoa": [
+    "cortisol nuoc bot",
+    "nuoc bot nua dem",
+    "cortisol dem",
+    "late night salivary cortisol"
+   ],
+   "co_ban": false
   }
  ]
 }
