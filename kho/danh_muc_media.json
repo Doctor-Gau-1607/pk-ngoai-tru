@@ -2117,6 +2117,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 6287597694596559141, dataset/images/-3734925325452792716.png (nhãn SCIN: Viral Exanthem 0,41, Hand foot and mouth disease 0,41, Eczema 0,18)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0546",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Trứng cá thông thường mức nhẹ: sẩn viêm nhỏ, nhân mụn, vết thâm sau viêm ở má và góc hàm",
+   "tep": "hinh/HA-DA-0546.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 339612674991011131, dataset/images/359598268047413532.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
