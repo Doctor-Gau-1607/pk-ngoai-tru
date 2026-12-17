@@ -2150,6 +2150,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 8404646019363232153, dataset/images/3460061151460537360.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0552",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ban dát–dát sẩn hồng nhạt rải rác ở lưng và vai của một trẻ, không chấm xuất huyết, không bọng nước (ca sốt phát ban do virus)",
+   "tep": "hinh/HA-DA-0552.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -560232169955476365, dataset/images/-5374486630107526497.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0587",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc dị ứng cấp: mảng hồng đỏ gồm sẩn phù và mụn nước nhỏ căng bóng ở mu bàn tay",
+   "tep": "hinh/HA-DA-0587.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2389185407987087869, dataset/images/-5825923352662531273.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
