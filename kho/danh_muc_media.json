@@ -2172,6 +2172,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 2389185407987087869, dataset/images/-5825923352662531273.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0772",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cẳng tay: ban hồng nhạt rải rác, bong vảy mịn trên nền da khô (viêm da mạn đã dịu dưới corticoid bôi)",
+   "tep": "hinh/HA-DA-0772.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1176139745215707994, dataset/images/527530180092854973.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0773",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Nếp khuỷu: da khô, sạm nhẹ, bong vảy mịn (viêm da mạn ở vùng nếp gấp)",
+   "tep": "hinh/HA-DA-0773.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -3729405817702330277, dataset/images/-4496469068484871833.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
