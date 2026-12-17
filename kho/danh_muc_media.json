@@ -2194,6 +2194,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -3729405817702330277, dataset/images/-4496469068484871833.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0777",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Trứng cá viêm ở mạn sườn, lưng ngoài bên trái: sẩn đỏ nâu rải rác và vết thâm sau viêm (đáp án: trứng cá)",
+   "tep": "hinh/HA-DA-0777.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 5373485488810311376, dataset/images/-1116085972492150093.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
