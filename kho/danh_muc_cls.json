@@ -3270,6 +3270,23 @@
     "ve demodex",
     "tim demodex"
    ]
+  },
+  {
+   "id": "progesteron",
+   "ten": "Progesteron huyết thanh (giữa pha hoàng thể, khoảng 7 ngày trước kỳ kinh dự kiến)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 150000,
+   "phut": 120,
+   "mac_dinh": "Progesteron giữa pha hoàng thể trên 3 ng/mL (có phóng noãn).",
+   "tu_khoa": [
+    "progesteron",
+    "progesterone",
+    "pha hoang the",
+    "phong noan",
+    "xac nhan phong noan",
+    "ngay 21"
+   ]
   }
  ]
 }
