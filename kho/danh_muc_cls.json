@@ -3254,6 +3254,22 @@
     "late night salivary cortisol"
    ],
    "co_ban": false
+  },
+  {
+   "id": "soi_demodex",
+   "ten": "Soi tươi tìm Demodex (vảy da, dịch mụn mủ, sợi lông) – đếm số con/vi trường",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 60000,
+   "phut": 30,
+   "mac_dinh": "Không thấy Demodex hoặc dưới 5 con/vi trường; không thấy sợi nấm.",
+   "tu_khoa": [
+    "demodex",
+    "soi demodex",
+    "soi tuoi demodex",
+    "ve demodex",
+    "tim demodex"
+   ]
   }
  ]
 }
