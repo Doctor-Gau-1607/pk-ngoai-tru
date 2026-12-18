@@ -3287,6 +3287,27 @@
     "xac nhan phong noan",
     "ngay 21"
    ]
+  },
+  {
+   "id": "arm_bet",
+   "ten": "Đo áp lực hậu môn – trực tràng (ARM) kèm nghiệm pháp tống bóng (BET)",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 1500000,
+   "phut": 60,
+   "mac_dinh": "Áp lực nghỉ và áp lực rặn của hậu môn – trực tràng bình thường, giãn cơ thắt khi rặn, tống bóng trong dưới 1 phút",
+   "tu_khoa": [
+    "ap luc hau mon",
+    "ap luc hau mon truc trang",
+    "arm",
+    "do ap luc hau mon",
+    "manometry",
+    "tong bong",
+    "nghiem phap tong bong",
+    "balloon expulsion",
+    "do ap luc truc trang",
+    "sinh ly hau mon"
+   ]
   }
  ]
 }
