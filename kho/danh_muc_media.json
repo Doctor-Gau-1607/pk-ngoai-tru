@@ -2227,6 +2227,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -4208839889358323211, dataset/images/-9167484454567867752.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0795",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Trứng cá ở vùng sau tai và chân tóc gáy một bên (nam 30–39 tuổi): vài sẩn viêm đỏ nhỏ 2–4 mm, chỗ trầy nhỏ đóng vảy máu, nền da hơi đỏ",
+   "tep": "hinh/HA-DA-0795.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 8496458793428452573, dataset/images/-6514128282467648092.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
