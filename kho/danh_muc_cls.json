@@ -3308,6 +3308,23 @@
     "do ap luc truc trang",
     "sinh ly hau mon"
    ]
+  },
+  {
+   "id": "upcr",
+   "ten": "Tỉ số protein/creatinin niệu (UPCR) hoặc protein niệu 24 giờ",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 100000,
+   "phut": 120,
+   "mac_dinh": "Tỉ số protein/creatinin niệu 0,10 g/g; protein niệu 24 giờ 0,1 g (bình thường)",
+   "tu_khoa": [
+    "protein nieu 24 gio",
+    "dam nieu 24 gio",
+    "protein creatinin nieu",
+    "upcr",
+    "dinh luong protein nieu",
+    "dam nieu dinh luong"
+   ]
   }
  ]
 }
