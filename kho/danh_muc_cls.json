@@ -3325,6 +3325,55 @@
     "dinh luong protein nieu",
     "dam nieu dinh luong"
    ]
+  },
+  {
+   "id": "xa_hinh_giap",
+   "ten": "Xạ hình tuyến giáp (Tc-99m hoặc I-123)",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 400000,
+   "phut": 120,
+   "mac_dinh": "Tuyến giáp bắt xạ đồng đều, không thấy nhân nóng hay nhân lạnh.",
+   "tu_khoa": [
+    "xa hinh",
+    "xa hinh tuyen giap",
+    "xa hinh giap",
+    "scintigraphy",
+    "tc99m",
+    "tc 99m",
+    "do tap trung iod"
+   ]
+  },
+  {
+   "id": "ft3",
+   "ten": "T3 toàn phần hoặc FT3",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 100000,
+   "phut": 90,
+   "mac_dinh": "FT3 4,8 pmol/L",
+   "tu_khoa": [
+    "ft3",
+    "t3",
+    "t3 toan phan",
+    "t3 tu do",
+    "triiodothyronine"
+   ]
+  },
+  {
+   "id": "trab",
+   "ten": "TRAb (kháng thể kháng thụ thể TSH)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 500000,
+   "phut": 2880,
+   "mac_dinh": "TRAb âm tính",
+   "tu_khoa": [
+    "trab",
+    "khang the khang thu the tsh",
+    "khang the basedow",
+    "tbii"
+   ]
   }
  ]
 }
