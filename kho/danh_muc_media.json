@@ -2293,6 +2293,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 860087713358687580, https://storage.googleapis.com/dx-scin-public-data/dataset/images/4408120570111819908.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0836",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc hóa ở cẳng tay: mảng đỏ có vảy tiết vàng dạng hạt, giữa đỏ sẫm có vệt cào, vài sẩn nhỏ vệ tinh (nhãn SCIN: chốc hoặc viêm da tiếp xúc).",
+   "tep": "hinh/HA-DA-0836.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1717394648501814629, https://storage.googleapis.com/dx-scin-public-data/dataset/images/1067620951281231772.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0842",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Herpes simplex tái phát ở da bụng dưới (vùng mu), nam cao tuổi: một đám mụn nước nhỏ đã đục xếp sát thành hàng ngang ngắn trên nền đỏ, quầng đỏ lan qua đường giữa",
+   "tep": "hinh/HA-DA-0842.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7961058950525057564, dataset/images/3546265489051713788.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
