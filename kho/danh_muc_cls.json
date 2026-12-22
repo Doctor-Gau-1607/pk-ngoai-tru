@@ -2627,6 +2627,20 @@
    ]
   },
   {
+   "id": "legionella_nt",
+   "ten": "Kháng nguyên Legionella trong nước tiểu",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 450000,
+   "phut": 1440,
+   "mac_dinh": "Âm tính",
+   "tu_khoa": [
+    "legionella",
+    "khang nguyen legionella",
+    "legionella nuoc tieu"
+   ]
+  },
+  {
    "id": "test_rota",
    "ten": "Test nhanh kháng nguyên rotavirus trong phân",
    "nhom": "xn",
