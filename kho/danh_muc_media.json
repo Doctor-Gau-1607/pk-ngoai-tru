@@ -2249,6 +2249,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2461094725105627345, dataset/images/19940625138969942.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0801",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Hồng ban đa dạng ở mu bàn tay, ngón tay và cẳng tay: nhiều sẩn và tổn thương hình bia (vòng đỏ, giữa nhạt hơn có sẩn nhỏ), rải rác; không bọng nước lớn, không trợt.",
+   "tep": "hinh/HA-DA-0801.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 7571584441951083699, dataset/images/-8728947785506236729.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
