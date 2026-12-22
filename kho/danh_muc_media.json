@@ -2260,6 +2260,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 7571584441951083699, dataset/images/-8728947785506236729.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0831",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc kèm viêm mô tế bào nhẹ ở cẳng chân: hai ổ đỏ sẫm, một ổ có mụn mủ trắng ở giữa, một ổ trợt nhỏ đóng vảy; quầng đỏ hai ổ hợp nhau.",
+   "tep": "hinh/HA-DA-0831.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -2288801710625587400, https://storage.googleapis.com/dx-scin-public-data/dataset/images/5495915177571105531.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
