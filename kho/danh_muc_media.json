@@ -2315,6 +2315,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -7961058950525057564, dataset/images/3546265489051713788.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0858",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn do côn trùng đốt ở cẳng tay gần cổ tay (nam trưởng thành, da sáng): một sẩn hồng đỏ to khoảng 1–1,5 cm, giữa có điểm vảy nhỏ, quầng hồng nhạt; cạnh đó một vết nhỏ có vảy xước; không mụn nước, không mủ",
+   "tep": "hinh/HA-DA-0858.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3332282818279676290, dataset/images/2717443941596411793.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
