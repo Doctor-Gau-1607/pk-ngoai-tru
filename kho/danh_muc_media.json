@@ -2337,6 +2337,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 5066409661869400714, dataset/images/7846235618886945562.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0867",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Da mu bàn tay người cao tuổi mỏng, nhăn, có mảng bầm tím không gồ và vài vết xước nhỏ (nhãn SCIN: ecchymoses, da Fitzpatrick 2, nữ 60–69 tuổi)",
+   "tep": "hinh/HA-DA-0867.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7098783168871569038, dataset/images/-8049340894007427923.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }

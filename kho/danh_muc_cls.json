@@ -3388,6 +3388,39 @@
     "khang the basedow",
     "tbii"
    ]
+  },
+  {
+   "id": "oct_hoang_diem",
+   "ten": "Chụp OCT hoàng điểm",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 300000,
+   "phut": 20,
+   "mac_dinh": "Lõm hố trung tâm hai mắt bình thường, võng mạc không dày, không có dịch.",
+   "tu_khoa": [
+    "chup oct",
+    "oct hoang diem",
+    "oct vong mac",
+    "oct mat",
+    "chup cat lop vong mac",
+    "chup cat lop hoang diem"
+   ]
+  },
+  {
+   "id": "chup_day_mat",
+   "ten": "Chụp ảnh màu đáy mắt",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 150000,
+   "phut": 10,
+   "mac_dinh": "Đáy mắt hai bên bình thường.",
+   "tu_khoa": [
+    "chup day mat",
+    "chup anh day mat",
+    "chup anh mau day mat",
+    "chup vong mac",
+    "chup mau day mat"
+   ]
   }
  ]
 }
