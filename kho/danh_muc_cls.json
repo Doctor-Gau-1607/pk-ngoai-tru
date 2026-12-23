@@ -3390,6 +3390,23 @@
    ]
   },
   {
+   "id": "anti_tpo",
+   "ten": "Anti-TPO (kháng thể kháng thyroid peroxidase)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 200000,
+   "phut": 2880,
+   "mac_dinh": "Đã lấy mẫu gửi labo ngoài, kết quả trả sau vài ngày.",
+   "tu_khoa": [
+    "anti tpo",
+    "tpo",
+    "tpoab",
+    "khang the khang tpo",
+    "khang the khang giap",
+    "khang the tuyen giap"
+   ]
+  },
+  {
    "id": "oct_hoang_diem",
    "ten": "Chụp OCT hoàng điểm",
    "nhom": "tham_do",
