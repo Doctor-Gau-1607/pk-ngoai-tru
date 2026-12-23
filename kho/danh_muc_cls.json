@@ -3435,6 +3435,21 @@
     "elastase",
     "suy tuy ngoai tiet"
    ]
+  },
+  {
+   "id": "na_k_nieu",
+   "ten": "Natri và kali niệu (mẫu bất kỳ hoặc 24 giờ)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 80000,
+   "phut": 60,
+   "mac_dinh": "Natri niệu, kali niệu trong giới hạn bình thường.",
+   "tu_khoa": [
+    "natri nieu",
+    "kali nieu",
+    "na k nieu",
+    "dien giai nieu"
+   ]
   }
  ]
 }
