@@ -2381,6 +2381,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -1694584375310842794, https://storage.googleapis.com/dx-scin-public-data/dataset/images/-3599077752870060235.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0919",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sốt phát ban do virus ở lưng dưới – mạn sườn trẻ nhỏ sát mép bỉm: dát sẩn hồng nhỏ, rải rác và vài đám, không mụn nước, không xuất huyết",
+   "tep": "hinh/HA-DA-0919.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -944541862483000325, dataset/images/2768136860958519547.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
