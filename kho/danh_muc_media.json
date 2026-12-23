@@ -2480,6 +2480,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -1964801097019886136, dataset/images/-4764318591436160244.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0980",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc không bọng nước ở cẳng tay gần khuỷu: mảng đỏ hồng nhiều chỗ đóng vảy vàng nâu ở rìa, vài sẩn đỏ vệ tinh (nhãn SCIN: chốc)",
+   "tep": "hinh/HA-DA-0980.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1003358831658393077, dataset/images/-4027806997035329030.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
