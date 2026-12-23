@@ -1542,7 +1542,9 @@
     "que thu 10 thong so",
     "bilirubin nieu",
     "que thu bilirubin",
-    "thu nuoc tieu tai giuong"
+    "thu nuoc tieu tai giuong",
+    "que thu ceton",
+    "thu ceton"
    ]
   },
   {
@@ -3466,6 +3468,25 @@
     "kali nieu",
     "na k nieu",
     "dien giai nieu"
+   ]
+  },
+  {
+   "id": "huyet_thanh_ebv",
+   "ten": "Huyết thanh EBV: kháng thể heterophile (monospot), IgM/IgG anti-VCA, anti-EBNA",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 350000,
+   "phut": 60,
+   "mac_dinh": "Heterophile âm tính · IgM anti-VCA âm tính",
+   "tu_khoa": [
+    "huyet thanh ebv",
+    "ebv",
+    "epstein barr",
+    "monospot",
+    "heterophil",
+    "anti vca",
+    "anti ebna",
+    "bach cau don nhan"
    ]
   }
  ]
