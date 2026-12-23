@@ -2348,6 +2348,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -7098783168871569038, dataset/images/-8049340894007427923.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0868",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc không bọng nước kèm viêm mô tế bào nhẹ ở cẳng tay người lớn (cận cảnh): nhiều chỗ trợt nông rỉ dịch phủ vảy vàng nâu, da quanh hồng, bóng, hơi nề.",
+   "tep": "hinh/HA-DA-0868.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -864191656117477043, https://storage.googleapis.com/dx-scin-public-data/dataset/images/-2917349207573648398.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0869",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc kèm viêm mô tế bào nhẹ ở cẳng tay người lớn tuổi (nhìn rộng): năm chỗ trợt, đóng vảy vàng nâu rải trên một vùng, da quanh ửng nhẹ.",
+   "tep": "hinh/HA-DA-0869.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -864191656117477043, https://storage.googleapis.com/dx-scin-public-data/dataset/images/-998028413493902389.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
