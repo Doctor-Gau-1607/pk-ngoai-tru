@@ -2436,6 +2436,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 5218632832342500942, dataset/images/-7772969854782631285.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0945",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay mạn ở hai đùi: nhiều mảng sẩn phù mờ màu hồng, gờ thấp, bờ mờ không đều, vài chỗ liền nhau; không mụn nước, không vảy (nữ 60–69 tuổi, da Fitzpatrick 5)",
+   "tep": "hinh/HA-DA-0945.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1306019410543480387, dataset/images/4761491203812701728.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
