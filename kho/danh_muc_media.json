@@ -2447,6 +2447,39 @@
    "nguon": "SCIN (Google Research & Stanford), case -1306019410543480387, dataset/images/4761491203812701728.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0962",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc bọng nước đã vỡ ở đùi: nhiều vết trợt tròn đỏ 0,5–2 cm, một đám tụm lại và vài vết riêng, không mày vàng dày (ảnh minh họa vùng đùi, không phải ảnh nhũ nhi)",
+   "tep": "hinh/HA-DA-0962.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -8905045605088907745, dataset/images/-276562011015744271.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0970",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vảy nến thể chấm – giọt ở lưng dưới: nhiều sẩn và chấm nhỏ màu hồng nâu có vảy mịn dọc giữa lưng xuống vùng cùng cụt, có một vết sẹo mảnh",
+   "tep": "hinh/HA-DA-0970.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1214152415217842430, dataset/images/8992004962400932960.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0971",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vảy nến thể mảng ở khuỷu tay người lớn tuổi: một mảng hồng viền vảy trắng và một mảng nhỏ phủ vảy trắng bạc",
+   "tep": "hinh/HA-DA-0971.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1964801097019886136, dataset/images/-4764318591436160244.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }

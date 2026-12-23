@@ -3504,6 +3504,39 @@
     "chi diem ung thu dai truc trang",
     "dau an ung thu dai trang"
    ]
+  },
+  {
+   "id": "hla_b1502",
+   "ten": "Xét nghiệm HLA-B*15:02 (trước khi dùng carbamazepin, oxcarbazepin)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 1000000,
+   "phut": 2880,
+   "mac_dinh": "HLA-B*15:02 âm tính",
+   "tu_khoa": [
+    "hla b1502",
+    "hla b15",
+    "hla b*15",
+    "hla b 1502",
+    "gen hla carbamazepin",
+    "di ung carbamazepin",
+    "di ung oxcarbazepin"
+   ]
+  },
+  {
+   "id": "sa_vu",
+   "ten": "Siêu âm tuyến vú và hạch nách",
+   "nhom": "sieu_am",
+   "co_ban": false,
+   "gia": 200000,
+   "phut": 20,
+   "mac_dinh": "Hai vú không thấy khối đặc, nang hay ổ tụ dịch; không giãn ống tuyến. Hạch nách hai bên không to.",
+   "tu_khoa": [
+    "sieu am vu",
+    "sieu am tuyen vu",
+    "sa vu",
+    "sieu am hach nach"
+   ]
   }
  ]
 }
