@@ -2392,6 +2392,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -944541862483000325, dataset/images/2768136860958519547.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0921",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc ở bụng trên rốn: đám đỏ hồng bờ không rõ, vài chấm đỏ và vết xước nhỏ, thêm vệt đỏ ngắn lệch sang trái người bệnh; không mụn nước, không mủ (ca TH-0615)",
+   "tep": "hinh/HA-DA-0921.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 4412120753157054552, dataset/images/-1117304357073393845.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
