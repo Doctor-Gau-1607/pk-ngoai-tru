@@ -2359,6 +2359,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -864191656117477043, https://storage.googleapis.com/dx-scin-public-data/dataset/images/-998028413493902389.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0889",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc ở lòng bàn tay và mặt trước cổ tay trái: đỏ lan tỏa mô cái, mô út, vài chấm trợt ở lòng bàn tay, dải sẩn đỏ trầy xước ở nếp cổ tay",
+   "tep": "hinh/HA-DA-0889.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 8887454391702181267, dataset/images/-2250475097452583156.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
