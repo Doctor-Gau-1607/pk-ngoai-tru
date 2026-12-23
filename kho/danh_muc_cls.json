@@ -3421,6 +3421,20 @@
     "chup vong mac",
     "chup mau day mat"
    ]
+  },
+  {
+   "id": "elastase_phan",
+   "ten": "Elastase phân (suy tụy ngoại tiết)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 400000,
+   "phut": 1440,
+   "mac_dinh": "Elastase phân trong giới hạn bình thường.",
+   "tu_khoa": [
+    "elastase phan",
+    "elastase",
+    "suy tuy ngoai tiet"
+   ]
   }
  ]
 }
