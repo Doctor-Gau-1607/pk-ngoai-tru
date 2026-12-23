@@ -2370,6 +2370,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 8887454391702181267, dataset/images/-2250475097452583156.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0901",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc khu trú ở mặt mu cổ tay, cạnh đầu xương trụ: vài sẩn – mụn nước nhỏ tụm lại trên nền hồng.",
+   "tep": "hinh/HA-DA-0901.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1694584375310842794, https://storage.googleapis.com/dx-scin-public-data/dataset/images/-3599077752870060235.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
