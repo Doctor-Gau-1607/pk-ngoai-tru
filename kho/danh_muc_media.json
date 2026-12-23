@@ -2403,6 +2403,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 4412120753157054552, dataset/images/-1117304357073393845.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0927",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay ở đùi và gối: nhiều mảng sẩn phù đỏ hồng nổi gồ nhẹ, bờ rõ, kích thước khác nhau, mảng lớn liền nhau quanh gối (nam 50–59 tuổi, da Fitzpatrick 2)",
+   "tep": "hinh/HA-DA-0927.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 8253745265933414534, dataset/images/-4982141201108309967.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0928",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay cấp ở hông – sườn (vùng cạp quần): nhiều sẩn phù tròn, bầu dục nổi gồ, bờ rõ, màu da hơi hồng, rải rác và tụ đám (nam, da Fitzpatrick 3)",
+   "tep": "hinh/HA-DA-0928.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 7595933408474634117, dataset/images/-7147666990248749019.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
