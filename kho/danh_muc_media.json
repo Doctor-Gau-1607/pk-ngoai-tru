@@ -2524,6 +2524,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 3640029505808518192, dataset/images/-987803215222873449.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0988",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc cấp ở mặt trước cẳng chân: mảng đỏ sẫm ranh giới rõ, nhiều sẩn nhỏ, vảy tiết nhỏ",
+   "tep": "hinh/HA-DA-0988.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -4189733889619361017, dataset/images/-7357091932064383953.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0989",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn đỏ nhỏ rải rác ở cẳng tay (phản ứng lan của viêm da tiếp xúc)",
+   "tep": "hinh/HA-DA-0989.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 5771554111956214513, dataset/images/-2936233789105696776.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
