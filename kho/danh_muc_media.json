@@ -2568,6 +2568,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -4146954066957570440, dataset/images/5708991993520343151.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1002",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc cấp mức nhẹ ở lưng trên người lớn: mảng hồng đỏ ranh giới mờ, nhiều chấm đỏ nhỏ li ti lan quanh, không mụn nước, không trợt",
+   "tep": "hinh/HA-DA-1002.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7324602606007068226, dataset/images/-8249078686592787085.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
