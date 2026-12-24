@@ -2601,6 +2601,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -171151970377645525, dataset/images/-8594260406533869498.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1075",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mảng đỏ có mụn nước li ti, vảy mỏng, một chấm vảy tiết ở cẳng tay gần cổ tay, vài sẩn đỏ rải rác (viêm da tiếp xúc), da Fitzpatrick 3",
+   "tep": "hinh/HA-DA-1075.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7206039626315740792, dataset/images/6207149359404916074.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
