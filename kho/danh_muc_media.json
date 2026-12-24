@@ -2612,6 +2612,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -7206039626315740792, dataset/images/6207149359404916074.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1076",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc kèm viêm mô tế bào nhẹ ở chi: một đám trợt đỏ sẫm khoảng 3 cm phủ vảy tiết vàng mật ong, quanh đó quầng đỏ hơi phù, vài sẩn nhỏ lân cận",
+   "tep": "hinh/HA-DA-1076.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1717394648501814629, dataset/images/1067620951281231772.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1077",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ghẻ: nhiều sẩn đỏ nhỏ 2–4 mm ở vùng bụng quanh rốn, vài sẩn xếp thành hàng ngắn, không vảy tiết, không quầng đỏ lan",
+   "tep": "hinh/HA-DA-1077.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1874037819789777509, dataset/images/-9204598874810533622.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
