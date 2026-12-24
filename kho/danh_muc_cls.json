@@ -3192,6 +3192,23 @@
    ]
   },
   {
+   "id": "nhu_anh",
+   "ten": "Chụp X-quang tuyến vú (nhũ ảnh) hai bên",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 200000,
+   "phut": 45,
+   "mac_dinh": "Hai vú không thấy khối, vi vôi hóa nghi ngờ hay co kéo cấu trúc.",
+   "tu_khoa": [
+    "nhu anh",
+    "x quang vu",
+    "x quang tuyen vu",
+    "mammography",
+    "mammogram",
+    "chup vu"
+   ]
+  },
+  {
    "id": "amh",
    "ten": "AMH (anti-Müllerian hormone) huyết thanh",
    "nhom": "xn",
