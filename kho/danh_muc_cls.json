@@ -1248,6 +1248,24 @@
    ]
   },
   {
+   "id": "ketone_mm",
+   "ten": "Ketone máu mao mạch (β-hydroxybutyrat, máy thử tại giường)",
+   "nhom": "tham_do",
+   "co_ban": true,
+   "gia": 60000,
+   "phut": 3,
+   "mac_dinh": "0,1 mmol/L",
+   "tu_khoa": [
+    "ketone mau",
+    "keton mau",
+    "ceton mau",
+    "ketone mao mach",
+    "keton mao mach",
+    "ceton mao mach",
+    "beta hydroxybutyrat"
+   ]
+  },
+  {
    "id": "cay_dich_da",
    "ten": "Nhuộm Gram và cấy dịch, mủ tổn thương da (kháng sinh đồ)",
    "nhom": "xn",
