@@ -2546,6 +2546,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 5771554111956214513, dataset/images/-2936233789105696776.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0993",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn ngứa do côn trùng đốt: nhiều sẩn đỏ hồng nhỏ 2–4 mm rải rác quanh cổ chân và cẳng chân dưới, nhiều sẩn có chấm sẫm ở giữa",
+   "tep": "hinh/HA-DA-0993.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -6159081838523346961, dataset/images/-784764438172230894.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
