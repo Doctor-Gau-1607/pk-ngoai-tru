@@ -3588,6 +3588,24 @@
     "sa vu",
     "sieu am hach nach"
    ]
+  },
+  {
+   "id": "ht_sot_mo",
+   "ten": "Huyết thanh sốt mò (IgM Orientia tsutsugamushi) hoặc PCR",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 300000,
+   "phut": 1440,
+   "mac_dinh": "IgM kháng Orientia tsutsugamushi: âm tính.",
+   "tu_khoa": [
+    "sot mo",
+    "orientia",
+    "tsutsugamushi",
+    "rickettsia",
+    "huyet thanh sot mo",
+    "igm sot mo",
+    "pcr sot mo"
+   ]
   }
  ]
 }
