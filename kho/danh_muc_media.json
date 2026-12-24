@@ -2491,6 +2491,39 @@
    "nguon": "SCIN (Google Research & Stanford), case -1003358831658393077, dataset/images/-4027806997035329030.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0982",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cẳng chân nam: điểm trợt nhỏ đóng vảy vàng, da đỏ hồng quanh vết, bờ không rõ (chốc kèm viêm mô tế bào nhẹ)",
+   "tep": "hinh/HA-DA-0982.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2568994983757403058, dataset/images/-1754707658302916156.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0983",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cẳng chân nam: mảng đỏ hồng bờ không rõ kéo dọc phần dưới cẳng chân (viêm mô tế bào nhẹ)",
+   "tep": "hinh/HA-DA-0983.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2568994983757403058, dataset/images/-7267847821736455901.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-0981",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da bàn tay (chàm) ở lòng bàn tay vùng mô út: mảng đỏ có sẩn, mụn nước li ti, không mủ (nhãn SCIN: Eczema)",
+   "tep": "hinh/HA-DA-0981.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3640029505808518192, dataset/images/-987803215222873449.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
