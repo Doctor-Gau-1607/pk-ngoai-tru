@@ -2096,6 +2096,22 @@
    ]
   },
   {
+   "id": "ph_thuc_quan",
+   "ten": "Đo pH (hoặc pH–trở kháng) thực quản 24 giờ",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 1500000,
+   "phut": 4320,
+   "mac_dinh": "Thời gian phơi nhiễm acid của thực quản trong giới hạn bình thường.",
+   "tu_khoa": [
+    "do ph thuc quan",
+    "ph thuc quan",
+    "ph 24 gio",
+    "ph tro khang",
+    "theo doi ph thuc quan"
+   ]
+  },
+  {
    "id": "xq_rang",
    "ten": "X-quang răng (cận chóp / toàn cảnh)",
    "nhom": "xquang",
