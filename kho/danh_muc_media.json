@@ -2755,6 +2755,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 7526719171509417827, dataset/images/2366691154046778346.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1170",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vết côn trùng (ong) đốt đang lành ở cẳng chân: một nốt đỏ tròn khoảng 1 cm, giữa có chấm trắng nhỏ, không viêm lan",
+   "tep": "hinh/HA-DA-1170.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2428548180168795187, dataset/images/-5998002369685042996.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
