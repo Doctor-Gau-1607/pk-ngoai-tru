@@ -2799,6 +2799,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 7693220514236792335, dataset/images/-6147839378922500645.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1213",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc không bọng nước ở da chi (cận cảnh): một chỗ tròn đỏ ẩm, một đám sẩn đỏ dính nhau đóng vảy nâu vàng, vài sẩn nhỏ có vảy sẫm ở giữa (nhãn SCIN: chốc 0,5 / zona 0,5; FST4)",
+   "tep": "hinh/HA-DA-1213.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -6287318435670851038, dataset/images/-8499520546324140238.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
