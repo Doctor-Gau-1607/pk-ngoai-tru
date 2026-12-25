@@ -414,6 +414,20 @@
    ]
   },
   {
+   "id": "sa_dm_thai_duong",
+   "ten": "Siêu âm động mạch thái dương và động mạch nách",
+   "nhom": "sieu_am",
+   "co_ban": false,
+   "gia": 350000,
+   "phut": 30,
+   "mac_dinh": "Thành động mạch thái dương hai bên không dày, không có quầng giảm âm",
+   "tu_khoa": [
+    "sieu am dong mach thai duong",
+    "sieu am thai duong",
+    "doppler dong mach thai duong"
+   ]
+  },
+  {
    "id": "ct_bung",
    "ten": "CT bụng có cản quang",
    "nhom": "ct",
