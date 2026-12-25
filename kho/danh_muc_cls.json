@@ -3620,6 +3620,37 @@
     "igm sot mo",
     "pcr sot mo"
    ]
+  },
+  {
+   "id": "igm_rubella",
+   "ten": "Huyết thanh rubella: IgM, IgG",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 350000,
+   "phut": 1440,
+   "mac_dinh": "IgM rubella âm tính.",
+   "tu_khoa": [
+    "rubella",
+    "igm rubella",
+    "igg rubella",
+    "huyet thanh rubella",
+    "khang the rubella"
+   ]
+  },
+  {
+   "id": "parvo_b19",
+   "ten": "Huyết thanh parvovirus B19: IgM, IgG",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 600000,
+   "phut": 2880,
+   "mac_dinh": "IgM parvovirus B19 âm tính.",
+   "tu_khoa": [
+    "parvovirus",
+    "parvo b19",
+    "parvovirus b19",
+    "igm parvo"
+   ]
   }
  ]
 }
