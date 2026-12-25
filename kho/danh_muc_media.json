@@ -2810,6 +2810,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -6287318435670851038, dataset/images/-8499520546324140238.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1249",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mảng đỏ hồng gần tròn giới hạn rõ ở cẳng chân da khô, nhiều chấm trợt li ti (nghi ung thư biểu mô tế bào vảy tại chỗ – bệnh Bowen; phân biệt ung thư tế bào đáy thể nông, chàm)",
+   "tep": "hinh/HA-DA-1249.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1242970815271213130, dataset/images/-928887517207109294.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
