@@ -2843,6 +2843,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -8231032302326763546, dataset/images/-8876350314932967279.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1261",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc ở cẳng tay: nhiều đốm, mảng đỏ hơi gồ rải rác, vài đốm kéo dài, một đốm có vảy vàng nhỏ",
+   "tep": "hinh/HA-DA-1261.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 4554657738494117603, dataset/images/-8125667483744734603.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
