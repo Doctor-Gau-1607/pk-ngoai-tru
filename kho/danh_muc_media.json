@@ -2777,6 +2777,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 1366859043595919799, dataset/images/-3530723513547595311.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1201",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc bội nhiễm kèm viêm mô tế bào nhẹ ở cẳng chân người lớn (cận cảnh): mảng đỏ sẫm trung tâm phủ vảy mỏng màu trắng ngà, da quanh đỏ hồng lan rộng, lấm tấm sẩn nhỏ (nhãn SCIN gốc: Impetigo / Allergic Contact Dermatitis)",
+   "tep": "hinh/HA-DA-1201.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 7693220514236792335, dataset/images/-8656605436854808685.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1202",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cùng tổn thương (nhìn rộng): một ổ đỏ phủ vảy trắng ở cẳng chân rám nắng, quanh đó đỏ nhạt lan rộng",
+   "tep": "hinh/HA-DA-1202.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 7693220514236792335, dataset/images/-6147839378922500645.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
