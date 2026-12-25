@@ -2744,6 +2744,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 8425990143655823139, dataset/images/-5089005137375914548.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1168",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Ban đỏ do ánh nắng (viêm da do ánh nắng/bỏng nắng) ở cổ bên và phần trên ngực trên nền da nâu: mảng đỏ hồng mờ, lấm tấm nhẹ, không mụn nước, không bong.",
+   "tep": "hinh/HA-DA-1168.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 7526719171509417827, dataset/images/2366691154046778346.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
