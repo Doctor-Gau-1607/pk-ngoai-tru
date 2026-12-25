@@ -3651,6 +3651,21 @@
     "parvovirus b19",
     "igm parvo"
    ]
+  },
+  {
+   "id": "te_bao_nieu",
+   "ten": "Tế bào học nước tiểu",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 150000,
+   "phut": 2880,
+   "mac_dinh": "Không thấy tế bào ác tính.",
+   "tu_khoa": [
+    "te bao hoc nuoc tieu",
+    "te bao nieu",
+    "tim te bao ac tinh nuoc tieu",
+    "urine cytology"
+   ]
   }
  ]
 }
