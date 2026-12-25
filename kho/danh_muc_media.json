@@ -2678,6 +2678,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -8409059137252391480, https://storage.googleapis.com/dx-scin-public-data/dataset/images/4366154978585266568.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1117",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc ở cẳng tay: mảng đỏ rộng bờ không đều, chấm đỏ lan quanh, giữa mảng sẩn – mụn nước li ti và hai vảy tiết vàng nâu nhỏ",
+   "tep": "hinh/HA-DA-1117.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -4550841138827406706, dataset/images/-6326008063809357153.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1134",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cùng tổn thương chụp nghiêng: viêm da tiếp xúc cẳng tay chưa lui, bề mặt bóng, sần mịn, hai vảy vàng nhạt nhỏ",
+   "tep": "hinh/HA-DA-1134.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -4550841138827406706, dataset/images/144679265822215422.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
