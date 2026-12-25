@@ -2766,6 +2766,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2428548180168795187, dataset/images/-5998002369685042996.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1177",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc cấp ở cẳng chân người cao tuổi: mảng đỏ hồng ranh giới rõ, cạnh thẳng khớp vùng áp chất tiếp xúc, mặt có nhiều sẩn li ti, không mụn nước, không trợt",
+   "tep": "hinh/HA-DA-1177.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1366859043595919799, dataset/images/-3530723513547595311.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
