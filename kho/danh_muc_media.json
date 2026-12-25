@@ -2821,6 +2821,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 1242970815271213130, dataset/images/-928887517207109294.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1258",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Nốt loét bờ gờ dày sừng, giữa lõm, quầng đỏ hồng quanh, ở chân (nghi ung thư biểu mô tế bào vảy; phân biệt keratoacanthoma, ung thư tế bào đáy, u hắc tố không sắc tố)",
+   "tep": "hinh/HA-DA-1258.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -3385663672767697299, dataset/images/-4259316532864426030.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
