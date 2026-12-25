@@ -2656,6 +2656,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -561381570252384995, dataset/images/717658965117278868.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1108",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc ở cẳng chân đoạn dưới: mảng bầu dục đỏ sẫm, hơi gồ, bề mặt bóng, giữa có vết xước thẳng, quanh mảng nhiều chấm đỏ nhỏ li ti",
+   "tep": "hinh/HA-DA-1108.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -5200291437205241079, dataset/images/1583230730423672688.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1115",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Zona ở thân mình (lưng – sườn): các đám dát đỏ nề, sẩn và mụn nước tụ chùm xếp thành hàng ngang, vài điểm trợt đóng vảy.",
+   "tep": "hinh/HA-DA-1115.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -8409059137252391480, https://storage.googleapis.com/dx-scin-public-data/dataset/images/4366154978585266568.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
