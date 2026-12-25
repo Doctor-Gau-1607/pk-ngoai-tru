@@ -1883,6 +1883,23 @@
    ]
   },
   {
+   "id": "xq_cot_song_co",
+   "ten": "X-quang cột sống cổ thẳng, nghiêng, chếch 3/4",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 150000,
+   "phut": 30,
+   "mac_dinh": "Cột sống cổ không thấy tổn thương xương, khe đĩa và lỗ tiếp hợp không hẹp đáng kể",
+   "tu_khoa": [
+    "x quang cot song co",
+    "xquang cot song co",
+    "phim cot song co",
+    "chup cot song co",
+    "phim co thang nghieng",
+    "x quang co chech"
+   ]
+  },
+  {
    "id": "mri_cot_song",
    "ten": "MRI cột sống (thắt lưng hoặc toàn bộ)",
    "nhom": "ct",
