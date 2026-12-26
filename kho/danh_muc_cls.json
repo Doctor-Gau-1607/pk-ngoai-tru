@@ -3684,6 +3684,25 @@
     "tim te bao ac tinh nuoc tieu",
     "urine cytology"
    ]
+  },
+  {
+   "id": "nghiem_phap_2_ly",
+   "ten": "Nghiệm pháp 2 ly định vị vi khuẩn (nước tiểu giữa dòng và nước tiểu sau xoa tuyến tiền liệt: soi, cấy định lượng)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 250000,
+   "phut": 2880,
+   "mac_dinh": "Không làm: chưa có chỉ định (chỉ định khi nghi viêm tuyến tiền liệt mạn; không làm khi viêm cấp).",
+   "tu_khoa": [
+    "nghiem phap 2 ly",
+    "nghiem phap hai ly",
+    "nghiem phap 4 ly",
+    "meares stamey",
+    "nuoc tieu sau xoa tuyen tien liet",
+    "dich tuyen tien liet",
+    "dinh vi vi khuan",
+    "nghiem phap bon ly"
+   ]
   }
  ]
 }
