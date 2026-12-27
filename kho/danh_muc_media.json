@@ -2942,6 +2942,28 @@
    "nguon": "SCIN (Google Research & Stanford), case 3589274505282818807, dataset/images/5365876785220152189.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1299",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc giai đoạn cấp ở cẳng tay: đám sẩn – mụn nước nhỏ dày đặc, vài mụn nước dẹt đã xẹp/trợt, giọt dịch vàng đóng vảy",
+   "tep": "hinh/HA-DA-1299.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1685418811189718839, dataset/images/-3991414355049708436.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1294",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc nhẹ ở chân, da người trẻ: mảng hồng nhạt ranh giới không rõ, lấm tấm sẩn nhỏ",
+   "tep": "hinh/HA-DA-1294.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -6049050576669625141, dataset/images/-669867429080519638.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }

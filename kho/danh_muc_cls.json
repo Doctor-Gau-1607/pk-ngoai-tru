@@ -3735,6 +3735,37 @@
     "dinh vi vi khuan",
     "nghiem phap bon ly"
    ]
+  },
+  {
+   "id": "vcug",
+   "ten": "Chụp bàng quang – niệu đạo lúc tiểu có cản quang (chụp bàng quang ngược dòng, VCUG/MCUG)",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 500000,
+   "phut": 45,
+   "mac_dinh": "Không thấy trào ngược bàng quang – niệu quản; niệu đạo bình thường.",
+   "tu_khoa": [
+    "chup bang quang nguoc dong",
+    "bang quang nieu dao luc tieu",
+    "vcug",
+    "mcug",
+    "chup bang quang"
+   ]
+  },
+  {
+   "id": "dmsa",
+   "ten": "Xạ hình thận DMSA",
+   "nhom": "tham_do",
+   "co_ban": false,
+   "gia": 1200000,
+   "phut": 180,
+   "mac_dinh": "Hai thận bắt xạ đều, không sẹo nhu mô.",
+   "tu_khoa": [
+    "dmsa",
+    "xa hinh than",
+    "xa hinh than dmsa",
+    "xa hinh nhu mo than"
+   ]
   }
  ]
 }
