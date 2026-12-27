@@ -3074,6 +3074,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 7484797722894632539, dataset/images/1232127286936083059.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1447",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vết côn trùng đốt ở mặt trong cánh tay: vài dát sẩn hồng nhỏ rải rác, gom đám, không loét; kèm nốt ruồi nâu",
+   "tep": "hinh/HA-DA-1447.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 4336240504062881387, dataset/images/1040533114460273199.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
