@@ -2975,6 +2975,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -352783143458693731, dataset/images/775781821009173730.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1344",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mảng hồng đơn độc phủ vảy trắng ở chân, vùng quanh gối (nhìn rộng) – tổn thương nghi ung thư biểu mô tế bào vảy",
+   "tep": "hinh/HA-DA-1344.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3747196333779670104, dataset/images/-7134854130582820075.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1345",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mảng hồng giới hạn rõ, giữa phủ vảy sừng trắng ngà dày (cận cảnh) – nghi ung thư biểu mô tế bào vảy; phân biệt bệnh Bowen, dày sừng, ung thư tế bào đáy thể nông, vảy nến",
+   "tep": "hinh/HA-DA-1345.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3747196333779670104, dataset/images/4207208742025269834.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
