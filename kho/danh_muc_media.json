@@ -2964,6 +2964,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -6049050576669625141, dataset/images/-669867429080519638.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1306",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Zona: dải dát đỏ nề trên có nhiều mụn nước nhỏ dịch trong tụ thành đám, xếp theo một dải da thần kinh (vùng da có lông, nam trưởng thành).",
+   "tep": "hinh/HA-DA-1306.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -352783143458693731, dataset/images/775781821009173730.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
