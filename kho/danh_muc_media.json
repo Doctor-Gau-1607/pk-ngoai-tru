@@ -3085,6 +3085,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 4336240504062881387, dataset/images/1040533114460273199.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1480",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Trứng cá mức nhẹ–vừa ở ngực trên (nữ trẻ): nhiều sẩn đỏ nhỏ rải rác hai bên, vài nhân đóng, vài nốt ruồi; có mảng che đen sẵn của nguồn",
+   "tep": "hinh/HA-DA-1480.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 581680478044802339, dataset/images/-8804304167667674576.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
