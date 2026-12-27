@@ -3019,6 +3019,39 @@
    "nguon": "SCIN (Google Research & Stanford), case 9094416934450217084, dataset/images/-4639546377033199002.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1395",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay: nhiều sẩn phù lớn bờ rõ, giữa trắng hồng, quầng đỏ xung quanh",
+   "tep": "hinh/HA-DA-1395.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 5648339779171772545, dataset/images/5981588154275979091.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1398",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay: vài sẩn phù và mảng viền vòng ở vai – cổ của người lớn tuổi",
+   "tep": "hinh/HA-DA-1398.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 8921106678900434918, dataset/images/1281951106283171619.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1399",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Mày đay: nhiều sẩn phù nhỏ hồng đỏ rải rác trên thân mình",
+   "tep": "hinh/HA-DA-1399.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -3768594983498155183, dataset/images/9030372736485025618.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
