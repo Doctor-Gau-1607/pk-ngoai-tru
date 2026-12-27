@@ -2909,6 +2909,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 4978513969635637288, dataset/images/-1205727439193920342.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1287",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc không bọng nước, một tổn thương ở tay: vết trợt đỏ ẩm bóng khoảng 2 cm, viền vảy mỏng, một cục vảy tiết vàng nhỏ ở rìa trên, quầng hồng hẹp (nhãn SCIN: chốc; da sáng, tuổi không rõ)",
+   "tep": "hinh/HA-DA-1287.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -1542593210179870498, https://storage.googleapis.com/dx-scin-public-data/dataset/images/5904657460937594916.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }

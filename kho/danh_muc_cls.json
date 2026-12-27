@@ -1900,6 +1900,21 @@
    ]
   },
   {
+   "id": "xq_cot_song_nguc",
+   "ten": "X-quang cột sống ngực thẳng nghiêng",
+   "nhom": "xquang",
+   "co_ban": false,
+   "gia": 150000,
+   "phut": 30,
+   "mac_dinh": "Cột sống ngực không thấy tổn thương xương, khe đĩa bình thường",
+   "tu_khoa": [
+    "x quang cot song nguc",
+    "xquang cot song nguc",
+    "x quang nguc cot song",
+    "cot song nguc thang nghieng"
+   ]
+  },
+  {
    "id": "xq_cot_song_co",
    "ten": "X-quang cột sống cổ thẳng, nghiêng, chếch 3/4",
    "nhom": "xquang",
