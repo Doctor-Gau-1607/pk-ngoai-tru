@@ -2920,6 +2920,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -1542593210179870498, https://storage.googleapis.com/dx-scin-public-data/dataset/images/5904657460937594916.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1289",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vết thủng nhỏ đóng vảy cạnh ngoài bàn chân trái, viền da trắng bợt, mu chân sưng hồng: vết đâm nhiễm trùng ở người đái tháo đường mất cảm giác",
+   "tep": "hinh/HA-DA-1289.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3589274505282818807, dataset/images/-1029834132011629215.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1290",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Cận cảnh vết thủng đóng vảy cạnh ngoài bàn chân trái, viền da trắng bợt, quầng hồng xung quanh",
+   "tep": "hinh/HA-DA-1290.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 3589274505282818807, dataset/images/5365876785220152189.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
