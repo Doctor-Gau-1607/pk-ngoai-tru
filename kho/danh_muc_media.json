@@ -2876,6 +2876,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -6172974054434578584, dataset/images/-4594637300045488838.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1282",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc không bọng nước ở đùi trẻ em ngay trên gối: hai ổ trợt tròn khoảng 1–1,5 cm đáy đỏ ướt, vảy nâu vàng, quầng hồng hẹp; đỉnh gối có vết trầy cũ (nhãn SCIN: chốc 0,5 / chốc loét 0,5)",
+   "tep": "hinh/HA-DA-1282.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1824416445374632389, dataset/images/-4240088649031254729.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1278",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chốc ở chi trẻ em, cận cảnh: hai ổ trợt tròn còn ướt bóng, đóng vảy nâu, quầng hồng quanh (nhãn SCIN: chốc 0,5 / chốc loét 0,5; cùng người bệnh với HA-DA-1282)",
+   "tep": "hinh/HA-DA-1278.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 1824416445374632389, dataset/images/-316598377851749651.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
