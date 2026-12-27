@@ -3008,6 +3008,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -521328877742525221, dataset/images/-2497522733940899759.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1379",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Thủy đậu giai đoạn sớm ở trẻ nhỏ: nhiều dát sẩn đỏ nhỏ, một số có đỉnh mụn nước, rải rác ở bụng quanh rốn",
+   "tep": "hinh/HA-DA-1379.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 9094416934450217084, dataset/images/-4639546377033199002.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
