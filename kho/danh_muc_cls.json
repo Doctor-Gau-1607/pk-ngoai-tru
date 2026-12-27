@@ -1095,6 +1095,23 @@
    ]
   },
   {
+   "id": "naat_truc_trang",
+   "ten": "NAAT phết trực tràng (Chlamydia trachomatis, Neisseria gonorrhoeae)",
+   "nhom": "xn",
+   "co_ban": false,
+   "gia": 600000,
+   "phut": 240,
+   "mac_dinh": "Phết trực tràng: C. trachomatis âm tính · N. gonorrhoeae âm tính.",
+   "tu_khoa": [
+    "naat truc trang",
+    "phet truc trang",
+    "pcr truc trang",
+    "lau truc trang",
+    "chlamydia truc trang",
+    "sti hau mon"
+   ]
+  },
+  {
    "id": "cay_nuoc_tieu",
    "ten": "Cấy nước tiểu giữa dòng, kháng sinh đồ",
    "nhom": "xn",
