@@ -2865,6 +2865,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2552477952067848585, dataset/images/3500721168724396601.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1266",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Viêm da tiếp xúc bán cấp: mảng đỏ hồng hình tròn, bờ rõ, bong vảy mịn ở mặt trước cổ tay (đúng hình miếng băng dán tròn)",
+   "tep": "hinh/HA-DA-1266.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -6172974054434578584, dataset/images/-4594637300045488838.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
