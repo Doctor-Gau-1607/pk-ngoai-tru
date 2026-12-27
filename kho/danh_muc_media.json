@@ -2854,6 +2854,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 4554657738494117603, dataset/images/-8125667483744734603.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1265",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Rôm sảy ở nhũ nhi/trẻ nhỏ: đám sẩn li ti đồng đều, màu da đến hồng nhạt ở cánh tay, rải rác thân cạnh nếp nách",
+   "tep": "hinh/HA-DA-1265.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2552477952067848585, dataset/images/3500721168724396601.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
