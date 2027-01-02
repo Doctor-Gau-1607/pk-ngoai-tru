@@ -3195,6 +3195,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -6172974054434578584, dataset/images/-4594637300045488838.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1523",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Phát ban dát sẩn ở lưng: nhiều dát và sẩn hồng đỏ 2–5 mm rải đều, đối xứng, vài chỗ hợp đám; không mụn nước, không bọng nước, không xuất huyết (minh họa phát ban do thuốc; nhãn SCIN: Drug Rash 0,67, Viral Exanthem 0,33).",
+   "tep": "hinh/HA-DA-1523.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7734606889662811774, dataset/images/-1281355500848464095.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1524",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Phát ban dát sẩn ở cánh tay và mạn sườn: dát, sẩn hồng đỏ nhỏ, vài chỗ hợp đám (cùng người với HA-DA-1523; nhãn SCIN: Drug Rash 0,67).",
+   "tep": "hinh/HA-DA-1524.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -7734606889662811774, dataset/images/7628589633492245971.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
