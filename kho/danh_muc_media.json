@@ -3217,6 +3217,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -7734606889662811774, dataset/images/7628589633492245971.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1530",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Trứng cá ở má và cằm (cận cảnh): nhân mở nhiều ở lỗ chân lông, sẩn đỏ nhỏ ở cằm, hai chấm sẫm màu; không thấy mắt, miệng",
+   "tep": "hinh/HA-DA-1530.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -906582537993925966, dataset/images/-369547900571553814.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
