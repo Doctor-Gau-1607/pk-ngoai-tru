@@ -3162,6 +3162,28 @@
    "nguon": "SCIN (Google Research & Stanford), case -272905418481506543, dataset/images/-5713800126022733320.png (nhãn SCIN: Insect Bite)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1509",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn đỏ do côn trùng đốt xếp cụm và dãy ở mặt sau đùi, không nhiễm trùng",
+   "tep": "hinh/HA-DA-1509.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -6755421689279015845, dataset/images/-1842753930621310199.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1510",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vết cào xước nông ở cuối cẳng tay sát cổ tay người lớn tuổi: hai vệt trợt đỏ, quầng hồng nhạt, không mủ (nhãn SCIN: abrasion)",
+   "tep": "hinh/HA-DA-1510.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 8393160382345884580, https://storage.googleapis.com/dx-scin-public-data/dataset/images/9000251155382685383.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
