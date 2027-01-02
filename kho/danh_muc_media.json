@@ -3151,6 +3151,17 @@
    "nguon": "SCIN (Google Research & Stanford), case 2606087520572543875, dataset/images/5221022206957404585.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1508",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Sẩn ngứa do côn trùng đốt ở cẳng tay: hơn mười sẩn đỏ 2–5 mm, gồ nhẹ, vài sẩn xếp thành hàng ngắn, một số có chấm ở giữa; không mụn nước, không mủ",
+   "tep": "hinh/HA-DA-1508.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -272905418481506543, dataset/images/-5713800126022733320.png (nhãn SCIN: Insect Bite)",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
