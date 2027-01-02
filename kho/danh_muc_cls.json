@@ -1954,6 +1954,22 @@
    ]
   },
   {
+   "id": "mri_co_ban_chan",
+   "ten": "MRI cổ chân – bàn chân",
+   "nhom": "ct",
+   "co_ban": false,
+   "gia": 2500000,
+   "phut": 120,
+   "mac_dinh": "Không thấy phù tủy xương, gãy xương hay tổn thương phần mềm.",
+   "tu_khoa": [
+    "mri ban chan",
+    "mri co chan",
+    "cong huong tu ban chan",
+    "cong huong tu co chan",
+    "chup mri ban chan"
+   ]
+  },
+  {
    "id": "nt_probnp",
    "ten": "NT-proBNP",
    "nhom": "xn",
