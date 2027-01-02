@@ -3129,6 +3129,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -6056787988290380741, dataset/images/3605742079922737437.png",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1506",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Chấm xuất huyết li ti rải rác ở đùi (ảnh da người khác, dùng minh họa chấm xuất huyết trong sốt xuất huyết Dengue; da Fitzpatrick 3), không mảng bầm, không bóng nước",
+   "tep": "hinh/HA-DA-1506.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case -9090002530881354580, dataset/images/-7902413542705171594.png (nhãn bác sĩ da liễu: Purpura / Pigmented purpuric eruption)",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
