@@ -3140,6 +3140,17 @@
    "nguon": "SCIN (Google Research & Stanford), case -9090002530881354580, dataset/images/-7902413542705171594.png (nhãn bác sĩ da liễu: Purpura / Pigmented purpuric eruption)",
    "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
    "trang_thai": "dung_duoc"
+  },
+  {
+   "id": "HA-DA-1507",
+   "loai": "hinh",
+   "nhom": "da",
+   "mo_ta": "Vảy nến thể mủ: mảng đỏ sẫm rộng ở ngực dưới vú và mạn sườn, bề mặt lấm tấm mụn mủ nhỏ trắng vàng, đám vảy tiết trắng vàng, vài sẩn vệ tinh ở rìa.",
+   "tep": "hinh/HA-DA-1507.jpg",
+   "kho": 1,
+   "nguon": "SCIN (Google Research & Stanford), case 2606087520572543875, dataset/images/5221022206957404585.png",
+   "giay_phep": "SCIN Data Use License – ghi nguồn; không tìm cách nhận dạng người trong ảnh",
+   "trang_thai": "dung_duoc"
   }
  ]
 }
